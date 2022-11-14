@@ -1,5 +1,15 @@
 Thoughts and inspirations to advance the [dribdat collective](https://opencollective.com/dribdat) and set up a [host organization](https://opencollective.com/aletsdat) to back the project.
 
+# Collective
+
+An Open Collective is the current organizational principle of the project at opencollective.com/dribdat - with virtual structure and transparent budget. We can also very much inspire ourselves from Open Collective as a project.
+
+[[Strategic Focus] API, Open Collective as a platform · Issue #5140 · opencollective/opencollective](https://github.com/opencollective/opencollective/issues/5140)
+Today, Open Collective is mostly a "website" and we would like to evolve in the direction of becoming more a "platform"
+
+[Post-Industrial "Labor"](https://mirror.xyz/klingefjord.eth/VdeN-PrlaH13UW9x5t-0VaWGHpJ6JOGwigZGQPasNy4)
+I’m a supporter of RadicalXChange and their mission of exploring new ways of structuring society.
+
 # Cooperative
 
 The associative/cooperative model is trendy and attractive in many ways. Open source friendly, championing software freedoms and important causes, we could set up a Swiss Verein (association) or Genossenschaft (co-op) committed to the goals of supporting this project. It would probably be the best way to continue on a non-profit-oriented model.
@@ -24,16 +34,6 @@ The Civio Foundation is an independent, non-profit organization based in Spain w
 
 Canadian Open Data Society
 [Organizations Supporting Open Data — Canadian Open Data Society](https://www.opendatasociety.ca/organizations-supporting-open-data)
-
-# Open Collective
-
-This is the current organizational principle of the project at opencollective.com/dribdat - with virtual structure and transparent budget. We can very much inspire ourselves from Open Collective.
-
-[[Strategic Focus] API, Open Collective as a platform · Issue #5140 · opencollective/opencollective](https://github.com/opencollective/opencollective/issues/5140)
-Today, Open Collective is mostly a "website" and we would like to evolve in the direction of becoming more a "platform"
-
-[Post-Industrial "Labor"](https://mirror.xyz/klingefjord.eth/VdeN-PrlaH13UW9x5t-0VaWGHpJ6JOGwigZGQPasNy4)
-I’m a supporter of RadicalXChange and their mission of exploring new ways of structuring society.
 
 # Charitable company
 
