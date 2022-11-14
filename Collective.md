@@ -1,6 +1,4 @@
-Thoughts and inspirations to advance the [dribdat collective](https://opencollective.com/dribdat) and set up a [host organization](https://opencollective.com/aletsdat) to back the project.
-
-# Collective
+_Thoughts and inspirations to advance the [dribdat collective](https://opencollective.com/dribdat) and set up a [host organization](https://opencollective.com/aletsdat) to back the project._
 
 An Open Collective is the current organizational principle of the project at opencollective.com/dribdat - with virtual structure and transparent budget. We can also very much inspire ourselves from Open Collective as a project.
 
