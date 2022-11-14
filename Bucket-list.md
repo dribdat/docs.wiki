@@ -1,0 +1,28 @@
+Feature ideas that were mentioned or discussed somewhere, without yet having an issue created around them:
+
+- Parse project data links to generate Resources
+- Show linked widgets in a Sources tab
+- Boxout service can also be used as project embed ("Feature this" button)
+- Cache boxouts data in the Resources model
+- Hashtags based Stages -centric indexed search page
+- Export entire site to CSV
+- DeckDeckGo intégration
+- Slides view to flip through all projects 
+- Create data in Attach
+- Edit event as warning
+- Alert inactive projects
+- Prominent Stage, Print buttons
+- Bootstrap tweet template
+- Data Package template
+- Create link in Attach data
+- Up to 3 custom User fields
+- Show README under Pitch
+- Connect Discord via Community link
+- Enable SSO via Discord
+- Sync Discord posts
+- Support hardware devices for presence monitoring
+- Support software standards for status monitoring
+- Show report of time invested by each team
+- Implement [DataPackage.js](https://jsfiddle.net/loleg/wnqhdL51/) for the data widget
+- Use a [Bootstrap](https://getbootstrap.com/docs/5.0/examples/dashboard/) template for our dashboard
+- Data graffiti "Claim the SEO-space while it's freshhh" (?)
