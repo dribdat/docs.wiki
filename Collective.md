@@ -39,7 +39,7 @@ Canadian Open Data Society
 [Post-Industrial "Labor"](https://mirror.xyz/klingefjord.eth/VdeN-PrlaH13UW9x5t-0VaWGHpJ6JOGwigZGQPasNy4)
 I’m a supporter of RadicalXChange and their mission of exploring new ways of structuring society.
 
-# Sustainable company
+# Company
 
 A few months ago I wrote a lean model canvas for dribdat as part of a circular economy workshop at Impact Hub bern. Some of these ideas went into a [Trello board](https://trello.com/b/ckphD7FQ/dribdat-lean-canvas). I've interfaced with people who work at B-corporations, and inquired into starting a company with the local startup-support office. For most people with a "digital product" this seems to be a decent way forward.
 
@@ -70,7 +70,11 @@ Create $10 billion of new wealth for lower income Americans through employee own
 [hirn® - Data Anlaysis as a Service (DAaaS)](https://www.hirn.ai/)
 Ein Kind stellt im Schnitt 500 Fragen am Tag.
 
-# Random links
+# Chaos
+
+One of the nice things about having a "weekend project", an itch that you keep on scratching, a deliciously messy bit of software to tinker with endlessly, is that it remains a perpetually unfinished poem. It's purpose cloudy and shifting, without any customers or investors or marketers to drill down the selling points.
+
+Here are some random links that more-or-less support the course of continued inaction on this topic:
 
 - [The Data Place - About](https://thedata.place/about/)
 - https://ofn-user-guide.gitbook.io/ofn-handbook/who-are-we
