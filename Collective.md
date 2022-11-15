@@ -3,7 +3,7 @@ _Thoughts and inspirations to advance the [dribdat collective](https://opencolle
 Besides the GitHub organization, an Open Collective is the current (dis)organizational principle of the project at https://opencollective.com/dribdat - with virtual structure and transparent budget. 
 
 We can also very much inspire ourselves from Open Collective as a project, e.g. [[Strategic Focus] API, Open Collective as a platform · Issue #5140 · opencollective/opencollective](https://github.com/opencollective/opencollective/issues/5140).
-Today, Open Collective is mostly a "website" and we would like to evolve in the direction of becoming more a "platform".
+> _Today, Open Collective is mostly a "website" and we would like to evolve in the direction of becoming more a "platform"._
 
 What wayposts do I see forward to build dribdat up into an active collective?
 
@@ -83,3 +83,5 @@ Here are some random links that more-or-less support the course of continued ina
 - https://www.republik.ch/2018/04/17/weder-staatlicher-fisch-noch-vogel-ag
 - https://graham-boyd.biz/rebuild-the-economy-leadership-and-you/
 - https://civicactions.com/
+
+_dribdat is the people!_
