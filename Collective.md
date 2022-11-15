@@ -1,6 +1,6 @@
 _Thoughts and inspirations to advance the [dribdat collective](https://opencollective.com/dribdat) and set up a [host organization](https://opencollective.com/aletsdat) to back the project._
 
-Besides the GitHub organization, an Open Collective is the current (dis)organizational principle of the project at https://opencollective.com/dribdat - with virtual structure and transparent budget. 
+Besides the GitHub organization, an Open Collective is the current (dis)organizational principle of dribdat, located at https://opencollective.com/dribdat - providing a virtual structure and a modicum of transparency around the initiative.
 
 We can also very much inspire ourselves from Open Collective as a project, e.g. [[Strategic Focus] API, Open Collective as a platform · Issue #5140 · opencollective/opencollective](https://github.com/opencollective/opencollective/issues/5140).
 > _Today, Open Collective is mostly a "website" and we would like to evolve in the direction of becoming more a "platform"._
