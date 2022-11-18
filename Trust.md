@@ -32,3 +32,5 @@ When Open means "Your Data Stays With You"
 
 [@mikko on Twitter](https://twitter.com/mikko/status/1589600594586923008)
 “-----BEGIN PRIVATE KEY-----”
+
+[Mapping the cyber sector](https://datacross.notion.site/Mapping-the-cyber-security-sector-with-ICT4Peace-045fd27d5e5c412ab822dd4f7395ecde)
