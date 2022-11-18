@@ -36,3 +36,5 @@ When Open means "Your Data Stays With You"
 [Mapping the cyber sector](https://datacross.notion.site/Mapping-the-cyber-security-sector-with-ICT4Peace-045fd27d5e5c412ab822dd4f7395ecde)
 
 [Trust in open data through transparency](https://journals.sagepub.com/doi/full/10.1177/1461444820979708)
+
+[Digital trust solutions](https://www2.deloitte.com/us/en/insights/topics/digital-transformation/digital-trust-solutions.html) (Deloitte)
