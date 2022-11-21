@@ -29,3 +29,4 @@ Some tech teams [take pride](https://tradeshowinternet.com/solutions/event-organ
 - [MediaWiki Hackathons Venue](https://www.mediawiki.org/wiki/Hackathons/Handbook/Venue)
 - [Health Hackathon Handbook](https://hackingmedicine.mit.edu/assets/Health_Hackathon_Handbook.pdf) (MIT)
 - [Hackathon.Guide](https://hackathon.guide/)
+- https://github.com/dribdat/awesome-hackathon#guides
