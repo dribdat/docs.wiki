@@ -5,5 +5,5 @@ As dribdat reboots open data [community showcases](https://make.opendata.ch/wiki
 Use the categories to the right for navigation, and of course - :hugs: feel free to contribute.
 
 See also: 
-- [awesome-hackathon :dark_sunglasses:](https://github.com/dribdat/awesome-hackathon)
-- [Opendata.ch Guide to Remote Hackdays](https://forum.opendata.ch/t/a-guide-to-remote-hackdays)
+- [awesome-hackathon :dark_sunglasses:](https://github.com/dribdat/awesome-hackathon) (GitHub)
+- [Guide to Remote Hackdays](https://forum.opendata.ch/t/a-guide-to-remote-hackdays) (opendata.ch)
