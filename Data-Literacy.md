@@ -12,6 +12,6 @@ The Recurse Center is a self-directed, community-driven educational retreat for 
 
 Further ideas and related Data Literacy resources:
 
-- https://handbuch.jugendhackt.de/
+- https://github.com/dribdat/awesome-hackathon#guides
 - http://odl.ischool.uw.edu/api_tutorial/
 - https://the-turing-way.netlify.app/welcome
