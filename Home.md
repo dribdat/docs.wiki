@@ -6,4 +6,6 @@ Use the categories to the right for navigation, and of course - :hugs: feel free
 
 See also: 
 - [awesome-hackathon :dark_sunglasses:](https://github.com/dribdat/awesome-hackathon) (GitHub)
+- [Co{re}creation for civic hackers](https://docs.dribdat.cc/whitepaper) (dribdat.cc)
 - [Guide to Remote Hackdays](https://forum.opendata.ch/t/a-guide-to-remote-hackdays) (opendata.ch)
+- [Power up your Hackdays!](https://forum.opendata.ch/t/power-up-your-hackdays/793/2) (opendata.ch)
