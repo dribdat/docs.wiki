@@ -1,6 +1,6 @@
 :speech_balloon: We are currently updating our guidelines. Please add [your comments here](https://github.com/dribdat/design/discussions/8)
 
-See also [Guide to Remote Hackdays](https://forum.opendata.ch/t/a-guide-to-remote-hackdays/628/1) (2020) and [A new wiki announcement](https://forum.opendata.ch/t/a-new-wiki-for-hackathon-guidelines/862).
+See also [Guide to Remote Hackdays](https://forum.opendata.ch/t/a-guide-to-remote-hackdays/628/1) (2020) and [A new wiki announcement](https://forum.opendata.ch/t/a-new-wiki-for-hackathon-guidelines/862) (2022).
 
 # Hack Code of Conduct
 
