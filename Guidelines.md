@@ -1,8 +1,20 @@
-This page reviews and revises https://make.opendata.ch/wiki/information:rules
+:speech_balloon: We are currently updating our guidelines. Please add [your comments here](https://github.com/dribdat/design/discussions/8)
+
+See also [Guide to Remote Hackdays](https://forum.opendata.ch/t/a-guide-to-remote-hackdays/628/1) (2020) and [A new wiki announcement](https://forum.opendata.ch/t/a-new-wiki-for-hackathon-guidelines/862).
+
+# Hack Code of Conduct
+
+This is the default notice built into dribdat:
 
 **All attendees, sponsors, partners, volunteers and staff at our hackathon are required to agree with the [Hack Code of Conduct](https://hackcodeofconduct.org/ "https://hackcodeofconduct.org/"). Organisers will enforce this code throughout the event. We expect cooperation from all participants to ensure a safe environment for everybody.**
 
-We are currently updating our guidelines. Please [add your comments here](https://forum.opendata.ch/t/a-guide-to-remote-hackdays/628/1 "https://forum.opendata.ch/t/a-guide-to-remote-hackdays/628/1").
+# 'New' Opendata.ch Guidelines
+
+For an upcoming event (GovTech) the rules have been revised and expanded https://opendata.ch/guidelines/
+
+# Original Opendata.ch Guidelines
+
+Source: https://make.opendata.ch/wiki/information:rules
 
 Team[](https://make.opendata.ch/wiki/information:rules#team)
 ------------------------------------------------------------
