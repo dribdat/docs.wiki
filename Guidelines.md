@@ -2,11 +2,15 @@
 
 See also [Guide to Remote Hackdays](https://forum.opendata.ch/t/a-guide-to-remote-hackdays/628/1) (2020) and [A new wiki announcement](https://forum.opendata.ch/t/a-new-wiki-for-hackathon-guidelines/862) (2022).
 
+# Contributor Covenant
+
+The [code_of_conduct.md](https://github.com/dribdat/dribdat/blob/main/code_of_conduct.md) file explains obligations of contributors to the Dribdat project itself.
+
 # Hack Code of Conduct
 
-This is the default notice built into dribdat:
+This is the default notice built into Dribdat when starting a new event (edit it in the "Community code" section):
 
-**All attendees, sponsors, partners, volunteers and staff at our hackathon are required to agree with the [Hack Code of Conduct](https://hackcodeofconduct.org/ "https://hackcodeofconduct.org/"). Organisers will enforce this code throughout the event. We expect cooperation from all participants to ensure a safe environment for everybody.**
+> **All attendees, sponsors, partners, volunteers and staff at our hackathon are required to agree with the [Hack Code of Conduct](https://hackcodeofconduct.org/ "https://hackcodeofconduct.org/"). Organisers will enforce this code throughout the event. We expect cooperation from all participants to ensure a safe environment for everybody.**
 
 # 'New' Opendata.ch Guidelines
 
